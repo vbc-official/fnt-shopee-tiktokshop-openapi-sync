@@ -1,0 +1,17 @@
+{
+  "name": "fnt-shopee-tiktokshop-openapi-sync",
+  "displayName": "Đồng bộ đơn hàng, tồn kho và đối soát sàn qua Shopee & TikTok Shop OpenAPI",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-shopee-tiktokshop-openapi-sync",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Đồng bộ đơn hàng, tồn kho và đối soát sàn qua Shopee & TikTok Shop OpenAPI - Thiết kế hệ thống kết nối Shopee Open Platform (v2) và TikTok Shop Partner | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-shopee-tiktokshop-openapi-sync cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-shopee-tiktokshop-openapi-sync"
+  ]
+}
